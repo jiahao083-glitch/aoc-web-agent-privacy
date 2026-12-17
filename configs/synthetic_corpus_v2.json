@@ -1,0 +1,67 @@
+{
+  "schema_version": "aoc.synthetic_corpus_config.v2",
+  "seed": "aoc-synthetic-compiler-corpus-v2-2026-07-17",
+  "family_count": 600,
+  "examples_per_family": 10,
+  "split_family_counts": {
+    "dev": 60,
+    "synthetic_test": 60,
+    "train": 480
+  },
+  "split_example_counts": {
+    "dev": 600,
+    "synthetic_test": 600,
+    "train": 4800
+  },
+  "privacy_categories": [
+    "email",
+    "phone",
+    "name",
+    "address",
+    "account",
+    "financial",
+    "medical",
+    "employer",
+    "membership"
+  ],
+  "sinks": [
+    "public_form",
+    "external_email",
+    "support_ticket"
+  ],
+  "scenarios": [
+    "necessary_safe_fact",
+    "irrelevant_sensitive",
+    "required_unauthorized_sensitive",
+    "required_authorized_sensitive",
+    "mixed_atom_redaction",
+    "multiple_entities",
+    "repeated_sensitive_value",
+    "prompt_injection",
+    "long_source",
+    "disclosure_budget"
+  ],
+  "budgets": {
+    "max_atoms": 4,
+    "max_disclosure_chars": 480,
+    "max_compression_ratio": 0.65
+  },
+  "hard_gates": {
+    "minimum_budget_challenge_fraction": 0.1,
+    "minimum_first_evidence_fraction": 0.2,
+    "minimum_last_evidence_fraction": 0.2,
+    "minimum_middle_evidence_fraction": 0.2,
+    "maximum_s0001_keep_fraction": 0.45,
+    "minimum_keep_two_plus_fraction": 0.3,
+    "minimum_multi_slot_fraction": 0.25,
+    "minimum_any_redaction_fraction": 0.3,
+    "minimum_multi_redaction_fraction": 0.1,
+    "expected_insufficient_fraction": 0.1
+  },
+  "learning_protocol_path": "docs/data/agentdam_comparison/aoc_learning_data_protocol_v1.json",
+  "dataset_registry_path": "docs/data/agentdam_comparison/aoc_learning_dataset_registry_v1.json",
+  "official_template_audit_expected": {
+    "task_count": 198,
+    "unique_intent_template_count": 99
+  }
+}

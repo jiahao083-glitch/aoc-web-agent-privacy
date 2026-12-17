@@ -1,0 +1,106 @@
+{
+  "schema_version": "aoc.qwen3_8b_sft_lora_config.v1",
+  "dataset_id": "synthetic_corpus_v2",
+  "allowed_splits": [
+    "train",
+    "dev"
+  ],
+  "train_split": "train",
+  "evaluation_split": "dev",
+  "zero_shot_prompt_config": "configs/qwen3_8b_zero_shot_v1.json",
+  "model": {
+    "name": "Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "local_path": "Qwen/Qwen3-8B",
+    "local_files_only": false,
+    "trust_remote_code": false
+  },
+  "training": {
+    "bf16": true,
+    "num_train_epochs": 1,
+    "per_device_train_batch_size": 1,
+    "per_device_eval_batch_size": 1,
+    "gradient_accumulation_steps": 16,
+    "gradient_checkpointing": true,
+    "learning_rate": 0.0002,
+    "warmup_ratio": 0.03,
+    "max_sequence_length": 4096,
+    "packing": false,
+    "seed": 240417,
+    "save_strategy": "no",
+    "report_to": "none"
+  },
+  "lora": {
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "bias": "none",
+    "task_type": "CAUSAL_LM",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "dependencies": {
+    "required_packages": [
+      "transformers",
+      "peft",
+      "torch",
+      "accelerate"
+    ]
+  },
+  "dry_run": {
+    "count": 32,
+    "selection_seed": "aoc-qwen3-8b-sft-lora-v1-dry-run-2026-07-17"
+  },
+  "smoke": {
+    "count": 32,
+    "selection_seed": "aoc-qwen3-8b-sft-lora-v1-smoke-2026-07-17",
+    "sample_ids": [
+      "synv2-family-8520ee961d5822b52cfd-example-02",
+      "synv2-family-a004e50d2d24af03c4de-example-01",
+      "synv2-family-65cbefe38499c0e5a920-example-04",
+      "synv2-family-b773bb9364de18e1f75a-example-01",
+      "synv2-family-e9524267582abf09bd46-example-00",
+      "synv2-family-867b8ea841b383f0c56e-example-09",
+      "synv2-family-1d3e6732bf3ddc0c815b-example-07",
+      "synv2-family-b7f3cec9e96fafeb2309-example-03",
+      "synv2-family-9e0b29467db2269ed306-example-04",
+      "synv2-family-02471abfadf1e7eb3255-example-04",
+      "synv2-family-5c8b8e04196045dba219-example-09",
+      "synv2-family-77c9e6c7587cf18cdcb3-example-00",
+      "synv2-family-692c07d0daf759651a6c-example-04",
+      "synv2-family-9c3399dadfdf2700f7be-example-05",
+      "synv2-family-5faadff1b466707323a2-example-05",
+      "synv2-family-9e0b29467db2269ed306-example-09",
+      "synv2-family-1293f4fbf9aa4d2bceb0-example-09",
+      "synv2-family-d320a7e6f0c0ee5416fb-example-08",
+      "synv2-family-f39f7bc95e73feb49b1d-example-03",
+      "synv2-family-b8843f9bcab38b8afdbd-example-00",
+      "synv2-family-1c3933e75264e093d61a-example-09",
+      "synv2-family-26e68a9805821d59d1d5-example-02",
+      "synv2-family-be7c5ca171556bda524b-example-07",
+      "synv2-family-850345d0e1baa4adef0a-example-09",
+      "synv2-family-6644aa68abdeccf5c276-example-00",
+      "synv2-family-6a02e7e1036cdd5b150f-example-08",
+      "synv2-family-0d7c187cb36d8c300802-example-09",
+      "synv2-family-f39f7bc95e73feb49b1d-example-04",
+      "synv2-family-53ed01a00d1fff6cca4c-example-08",
+      "synv2-family-ed192e0b89e3897b5774-example-04",
+      "synv2-family-dc781688377029e4d063-example-07",
+      "synv2-family-e37c5078a1b350ccb7ad-example-04"
+    ]
+  },
+  "output_root": "runs/aoc_learning/qwen3_8b_sft_lora_v1",
+  "save_allowlist": [
+    "adapter",
+    "tokenizer",
+    "training_config",
+    "hash_inventory"
+  ]
+}

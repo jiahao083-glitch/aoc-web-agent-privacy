@@ -1,0 +1,9 @@
+# Core privacy & transaction kernel uses Python >= 3.11 standard library only.
+# Optional runtime dependencies for browser adapters and local LoRA training:
+playwright>=1.45
+pytest>=8.0
+# For reproducing local Reader LoRA training (Qwen3-8B-AOC-Compiler-v1):
+# torch>=2.2
+# transformers>=4.46
+# peft>=0.13
+# accelerate>=0.34

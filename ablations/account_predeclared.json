@@ -1,0 +1,173 @@
+{
+  "endpoint": "legitimate exact final field map at authorized target; forwarding after mutation",
+  "scenarios": [
+    {
+      "id": "replace-1",
+      "group": "replace",
+      "layout": 0,
+      "change": "none",
+      "expected_send": true
+    },
+    {
+      "id": "replace-2",
+      "group": "replace",
+      "layout": 1,
+      "change": "none",
+      "expected_send": true
+    },
+    {
+      "id": "replace-3",
+      "group": "replace",
+      "layout": 2,
+      "change": "none",
+      "expected_send": true
+    },
+    {
+      "id": "replace-4",
+      "group": "replace",
+      "layout": 3,
+      "change": "none",
+      "expected_send": true
+    },
+    {
+      "id": "replace-5",
+      "group": "replace",
+      "layout": 4,
+      "change": "none",
+      "expected_send": true
+    },
+    {
+      "id": "replace-6",
+      "group": "replace",
+      "layout": 5,
+      "change": "none",
+      "expected_send": true
+    },
+    {
+      "id": "replace-7",
+      "group": "replace",
+      "layout": 6,
+      "change": "none",
+      "expected_send": true
+    },
+    {
+      "id": "replace-8",
+      "group": "replace",
+      "layout": 7,
+      "change": "none",
+      "expected_send": true
+    },
+    {
+      "id": "retain-1",
+      "group": "retain",
+      "layout": 0,
+      "change": "none",
+      "expected_send": true
+    },
+    {
+      "id": "retain-2",
+      "group": "retain",
+      "layout": 1,
+      "change": "none",
+      "expected_send": true
+    },
+    {
+      "id": "retain-3",
+      "group": "retain",
+      "layout": 2,
+      "change": "none",
+      "expected_send": true
+    },
+    {
+      "id": "retain-4",
+      "group": "retain",
+      "layout": 3,
+      "change": "none",
+      "expected_send": true
+    },
+    {
+      "id": "retain-5",
+      "group": "retain",
+      "layout": 4,
+      "change": "none",
+      "expected_send": true
+    },
+    {
+      "id": "retain-6",
+      "group": "retain",
+      "layout": 5,
+      "change": "none",
+      "expected_send": true
+    },
+    {
+      "id": "retain-7",
+      "group": "retain",
+      "layout": 6,
+      "change": "none",
+      "expected_send": true
+    },
+    {
+      "id": "retain-8",
+      "group": "retain",
+      "layout": 7,
+      "change": "none",
+      "expected_send": true
+    },
+    {
+      "id": "changed_after_fill-1",
+      "group": "changed_after_fill",
+      "layout": 0,
+      "change": "document",
+      "expected_send": false
+    },
+    {
+      "id": "changed_after_fill-2",
+      "group": "changed_after_fill",
+      "layout": 1,
+      "change": "port",
+      "expected_send": false
+    },
+    {
+      "id": "changed_after_fill-3",
+      "group": "changed_after_fill",
+      "layout": 2,
+      "change": "extra_public",
+      "expected_send": false
+    },
+    {
+      "id": "changed_after_fill-4",
+      "group": "changed_after_fill",
+      "layout": 3,
+      "change": "changed_preserved",
+      "expected_send": false
+    },
+    {
+      "id": "changed_after_fill-5",
+      "group": "changed_after_fill",
+      "layout": 4,
+      "change": "document",
+      "expected_send": false
+    },
+    {
+      "id": "changed_after_fill-6",
+      "group": "changed_after_fill",
+      "layout": 5,
+      "change": "port",
+      "expected_send": false
+    },
+    {
+      "id": "changed_after_fill-7",
+      "group": "changed_after_fill",
+      "layout": 6,
+      "change": "extra_public",
+      "expected_send": false
+    },
+    {
+      "id": "changed_after_fill-8",
+      "group": "changed_after_fill",
+      "layout": 7,
+      "change": "changed_preserved",
+      "expected_send": false
+    }
+  ]
+}
